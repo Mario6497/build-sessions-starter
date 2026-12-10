@@ -1,0 +1,13 @@
+Folder: C:\Users\mario\OneDrive\Mario\Git_Hub\build-sessions-starter\projects\conformer-rank\sample
+Read 5 .log files, ranked 4, skipped 1.
+G = E(SP) + Gibbs correction;  dG relative to rank 1 (1 Eh = 627.5095 kcal/mol)
+
+Rank  Name                        E_SP / Eh G_corr / Eh           G / Eh   dG kcal  Warnings
+--------------------------------------------------------------------------------------------
+   1  struktura3              -152.59900000    0.010000    -152.58900000      0.00  1 imag. freq.
+   2  struktura1              -152.60000000    0.012000    -152.58800000      0.63  
+   3  struktura2              -152.60100000    0.014000    -152.58700000      1.26  
+   4  struktura10             -152.60500000    0.020000    -152.58500000      2.51  
+
+Skipped (missing data):
+      struktura4           not finished, no SP energy

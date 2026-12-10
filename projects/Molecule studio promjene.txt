@@ -1,0 +1,4 @@
+Brojevi neka se ne vide preko drugih atoma, neka nestanu čim atom zasjenjuje neki drugi atom.
+Neka wireframe opcija izgleda malo deblje, pretanke su mi linije, neka budu 60 posto deblje.
+Nek postoji opcija da se sakriju vodici.
+program ne radi glatko kada okrećem molekulu, proces je spor i kao da zastajkuje, na laptopu je malo bolje, a na PC-u je dosta loše.
